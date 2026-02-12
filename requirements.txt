@@ -1,0 +1,36 @@
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-dotenv==1.0.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# LangChain and LLM integration
+langchain>=0.1.11,<0.2
+langchain-community>=0.0.28
+langgraph>=0.0.31
+langchain-google-genai>=1.0.0
+langchain-text-splitters>=0.0.1
+
+# Vector database and embeddings
+pinecone[grpc]==3.0.1
+langchain-pinecone==0.0.3
+
+# Document processing
+pypdf==4.0.0
+langchain-text-splitters==0.0.1
+
+# Async support
+httpx==0.25.2
+aiofiles==23.2.1
+
+# Utilities
+requests==2.31.0
+numpy==1.24.3
+python-multipart==0.0.6
+
+# Development (optional)
+pytest==7.4.3
+pytest-asyncio==0.23.1
+black==23.12.1
+flake8==6.1.0
+mypy==1.7.1
